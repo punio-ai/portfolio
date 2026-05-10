@@ -1,0 +1,37 @@
+# Virtual environments — never commit these
+venv/
+env/
+.venv/
+ENV/
+
+# API keys and secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# MacOS junk
+.DS_Store
+
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# VS Code settings (optional — remove this line if you want to share settings)
+.vscode/
+
+# PyCharm
+.idea/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
